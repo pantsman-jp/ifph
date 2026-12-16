@@ -9,7 +9,7 @@ $$
 $h$ の定義は、
 
 $$
-h\ x=f(g\ x)
+h \ x=f \ (g\ x)
 $$
 
 である。ここで $x = \bot$ とすると、
@@ -17,7 +17,7 @@ $$
 $$
 \begin{aligned}
 h \ \bot
-&= f(g \ \bot) \\
+&= f \ (g \ \bot) \\
 &= f \ \bot \\
 &= \bot
 \end{aligned}
