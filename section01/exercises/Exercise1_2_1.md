@@ -1,4 +1,4 @@
-$square infinity$ の評価が停止しないことを示す。
+$square \  infinity$ の評価が停止しないことを示す。
 
 $square$ および $infinity$ が以下のように定義されているとする。
 
@@ -16,7 +16,7 @@ $infinity$ には基底となる値がなく、 $infinity$ の値を求めよう
 したがって、
 
 $$
-square infinity
+square \  infinity
 = infinity * infinity
 = (infinity + 1) * (infinity + 1)
 = ...
@@ -24,4 +24,4 @@ $$
 
 となり、`*` の計算に必要な $infinity$ の値を求める段階で再帰が止まらなくなる。
 
-故に、$square infinity$ の評価は停止しない。
+故に、$square \  infinity$ の評価は停止しない。
