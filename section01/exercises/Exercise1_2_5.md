@@ -17,9 +17,9 @@ $$
 ここで、
 
 $$
-n=\operatorname{size}(e),\quad
-a=\operatorname{size}(e_1),\quad
-b=\operatorname{size}(e_2)
+n = size(e),\quad
+a = size(e_1),\quad
+b = size(e_2)
 $$
 
 とおく。
@@ -31,7 +31,7 @@ $$
 size(succ(pred(e))
 &= 1 + (1 + n) \\
 &= n + 2 \\
-&> n
+&> n \\
 &= size(e)
 \end{aligned}
 $$
@@ -45,7 +45,7 @@ $$
 size(add(zero, e_2))
 &= 1 + 2(1 + b) \\
 &= 2b + 3 \\
-&> b
+&> b \\
 &= size(e_2)
 \end{aligned}
 $$
@@ -55,8 +55,8 @@ $$
 $$
 \begin{aligned}
 size(add(succ(e_1), e_2))
-&=1+2((1+a)+b)\\
-&=3+2a+2b
+&= 1 + 2((1 + a) + b) \\
+&= 3 + 2a + 2b
 \end{aligned}
 $$
 
@@ -65,8 +65,8 @@ $$
 $$
 \begin{aligned}
 size(succ(add(e_1, e_2)))
-&=1+1+2(a+b)\\
-&=2+2a+2b
+&= 1 + 1 + 2(a + b)\\
+&= 2 + 2a + 2b
 \end{aligned}
 $$
 
