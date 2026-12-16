@@ -16,10 +16,12 @@ $infinity$ には基底となる値がなく、 $infinity$ の値を求めよう
 したがって、
 
 $$
-square \  infinity
-= infinity * infinity
-= (infinity + 1) * (infinity + 1)
-= ...
+\begin{aligned}
+square \ infinity
+&= infinity * infinity \\
+&= (infinity + 1) * (infinity + 1) \\
+&= \cdots
+\end{aligned}
 $$
 
 となり、`*` の計算に必要な $infinity$ の値を求める段階で再帰が止まらなくなる。
