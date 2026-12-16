@@ -24,4 +24,4 @@ $$
 
 となり、`*` の計算に必要な $infinity$ の値を求める段階で再帰が止まらなくなる。
 
-故に、$square \  infinity$ の評価は停止しない。
+故に $square \  infinity$ の評価は停止しない。 $\blacksquare$
