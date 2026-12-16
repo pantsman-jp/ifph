@@ -5,6 +5,7 @@ Richard Bird's Introduction to Functional Programming using Haskell 2nd edition.
 
 This repository contains source code examples from the book
 and my own solutions to the exercises in each section.
+Exercise solutions and proofs are written in Japanese.
 
 ## Book
 
@@ -35,3 +36,7 @@ and my own solutions to the exercises in each section.
 | `sectionXX/` | Contains code for each section.              |
 | `examples/`  | Contains source code examples from the book. |
 | `exercises/` | Contains my solutions to the exercises.      |
+
+---
+
+Copyright (c) 2026 [@pantsman](https://github.com/pantsman-jp)
