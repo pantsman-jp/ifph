@@ -1,0 +1,37 @@
+# Introduction to Functional Programming using Haskell
+
+A study repository for
+Richard Bird's Introduction to Functional Programming using Haskell 2nd edition.
+
+This repository contains source code examples from the book
+and my own solutions to the exercises in each section.
+
+## Book
+
+- Japanese Edition (I'm reading): <https://www.ohmsha.co.jp/book/9784274068966.html>
+- English Edition (2nd Edition): <https://www.pearson.com/en-gb/subject-catalog/p/introduction-functional-programming-introduction-functional-programming/P200000003728/9780134843469>
+
+## Directory Structure
+
+```text
+.
+├── README.md
+├── section01/
+│   ├── examples/
+│   └── exercises/
+├── section02/
+│   ├── examples/
+│   └── exercises/
+├── section03/
+│   ├── examples/
+│   └── exercises/
+└── ...
+```
+
+### Directories
+
+| Directory    | Description                                  |
+| ------------ | -------------------------------------------- |
+| `sectionXX/` | Contains code for each section.              |
+| `examples/`  | Contains source code examples from the book. |
+| `exercises/` | Contains my solutions to the exercises.      |
