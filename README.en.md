@@ -3,7 +3,7 @@
 [日本語](README.md) | [English](README.en.md)
 
 A study repository for
-Richard Bird's Introduction to Functional Programming using Haskell 2nd edition.
+_Richard Bird's Introduction to Functional Programming using Haskell, 2nd edition_.
 
 This repository contains source code examples from the book
 and my own solutions to the exercises in each section.
