@@ -42,7 +42,7 @@ $$
 x == y \implies y == x
 $$
 
-が成立する。
+が成立する。 $\blacksquare$
 
 ## 推移律
 
@@ -68,4 +68,4 @@ $$
 (x == y) \land (y == z) \implies x == z
 $$
 
-が成立する。
+が成立する。 $\blacksquare$
