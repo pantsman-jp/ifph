@@ -13,7 +13,6 @@ $$
 
 - $x=\mathrm{False}$ のとき、 $\mathrm{False} == \mathrm{False} = \mathrm{True}$。
 - $x=\mathrm{True}$ のとき、 $\mathrm{True} == \mathrm{True} = \mathrm{True}$。
--
 
 したがって、
 
