@@ -6,11 +6,11 @@ m `add` Succ n = Succ (m `add` n)
 
 mult :: Nat -> Nat -> Nat
 m `mult` Zero = Zero
-m `mult` Succ n = (m `mult` n) + m
+m `mult` Succ n = (m `mult` n) `add` m
 
 pow :: Nat -> Nat -> Nat
 m `pow` Zero = Succ Zero
-m `pow` Succ n = (m `pow` n) * m
+m `pow` Succ n = (m `pow` n) `mult` m
 
 instance Eq Nat where
   Zero == Zero = True
