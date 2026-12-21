@@ -106,4 +106,4 @@ $$
 logNat(2\uparrow m)=m
 $$
 
-が成立する。
+が成立する。 $\square$
