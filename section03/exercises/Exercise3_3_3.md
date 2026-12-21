@@ -3,11 +3,6 @@
 
 ## 1. プログラムの構成
 
-まず、比較と減算を定義する。
-
-$less \ m  \ n$ は $m < n$ を判定し、 $minus \  m \ n$ は $m-n$ を計算する。
-ただし、 $m<n$ の場合は $Zero$ を返すものとする。
-
 ```Haskell
 less :: Nat -> Nat -> Bool
 less Zero Zero = False
@@ -19,21 +14,13 @@ minus :: Nat -> Nat -> Nat
 m `minus` Zero = m
 Zero `minus` Succ _ = Zero
 Succ m `minus` Succ n = m `minus` n
-```
 
-これらを使って除算を定義する。
-
-```Haskell
 quotNat :: Nat -> Nat -> Nat
 quotNat _ Zero = error "division by zero"
 quotNat m n@(Succ _)
   | m `less` n = Zero
   | otherwise = Succ (quotNat (m `minus` n) n)
 ```
-
-$quotNat \ m \ n$ は $m/n$ を表す。
-
-この処理を繰り返すことで商を求める。
 
 有限自然数については、除算のたびに被除数が小さくなるため、必ず停止する。
 
@@ -150,7 +137,7 @@ $$
 
 $$
 \begin{aligned}
-&quotNat(n\times Succ\ k,n)\\
+& quotNat(n\times Succ\ k,n)\\
 &=quotNat((n\times k)+n,n)\\
 &=Succ(quotNat(n\times k,n))\\
 &=Succ\ k
