@@ -44,9 +44,7 @@ $$
 示すべきことは、
 
 $$
-k\times(m+Succ\ p)
-=
-(k\times m)+(k\times Succ\ p)
+k \times (m + Succ \ p) = (k \times m) + (k \times Succ \ p)
 $$
 
 である。
