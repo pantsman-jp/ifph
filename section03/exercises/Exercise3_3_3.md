@@ -115,7 +115,7 @@ $$
 
 $$
 \begin{aligned}
-\operatorname{quotNat}(Zero,n)
+quotNat(Zero,n)
 &=Zero
 \end{aligned}
 $$
@@ -162,7 +162,7 @@ $$
 数学的帰納法により、任意の有限自然数 $m$ と正の有限自然数 $n$ に対して、
 
 $$
-\operatorname{quotNat}(n\times m,n)=m
+quotNat(n\times m,n)=m
 $$
 
 が成立する。
