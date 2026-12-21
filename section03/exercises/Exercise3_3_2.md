@@ -50,7 +50,7 @@ $$
 ここでは既に示した、
 
 $$
-\operatorname{foldn}\ Succ\ Zero\ n=n
+foldn\ Succ\ Zero\ n=n
 $$
 
 を使用している。
@@ -80,8 +80,8 @@ $$
 \begin{aligned}
 m+n
 &=f(m)\\
-&=f(\operatorname{foldn}\ Succ\ Zero\ m)\\
-&=\operatorname{foldn}\ Succ\ n\ m\\
+&=f(foldn\ Succ\ Zero\ m)\\
+&=foldn\ Succ\ n\ m\\
 &=n+m
 \end{aligned}
 $$
