@@ -21,8 +21,8 @@ type Cnum a = (a -> a) -> (a -> a)
 succ :: Cnum a -> Cnum a
 succ cn f = f . cn f
 
-church :: Int -> Cnum Int
-church = foldn succ zero
+-- church :: Int -> Cnum Int
+-- church = foldn succ zero
 
 natural :: Cnum Int -> Int
 natural cn = cn (+ 1) 0
@@ -30,8 +30,8 @@ natural cn = cn (+ 1) 0
 plus1 :: Cnum a -> Cnum a -> Cnum a
 plus1 cn dn f = cn f . dn f
 
-plus2 :: Cnum (Cnum a) -> Cnum a -> Cnum a
-plus2 cn = cn succ
+-- plus2 :: Cnum (Cnum a) -> Cnum a -> Cnum a
+-- plus2 cn = cn succ
 
 times1 :: Cnum a -> Cnum a -> Cnum a
 times1 cn dn = cn . dn
