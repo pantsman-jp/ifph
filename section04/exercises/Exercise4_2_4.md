@@ -3,7 +3,7 @@
 すべての $xss, yss$ について、
 
 $$
-concat\ (xss \mathbin{+\!\!+} yss) = concat\ (xss) \mathbin{+\!\!+} concat\ (yss)
+concat\ (xss ++ yss) = concat\ (xss) ++ concat\ (yss)
 $$
 
 が成り立つ。
@@ -17,10 +17,10 @@ concat (xs : xss) = xs ++ concat xss
 
 とする。
 
-また、 $\mathbin{+\!\!+}$ の結合法則は認める。すなわち、すべての $xs, ys, zs$ について、
+また、 $++$ の結合法則は認める。すなわち、すべての $xs, ys, zs$ について、
 
 $$
-(xs \mathbin{+\!\!+} ys) \mathbin{+\!\!+} zs = xs \mathbin{+\!\!+} (ys \mathbin{+\!\!+} zs)
+(xs ++ ys) ++ zs = xs ++ (ys ++ zs)
 $$
 
 が成り立つとする。
@@ -35,10 +35,10 @@ $xss = [\ ]$ のとき、
 
 $$
 \begin{aligned}
-concat\ ([\ ] \mathbin{+\!\!+} yss)
+concat\ ([\ ] ++ yss)
 &= concat\ (yss) \\
-&= [\ ] \mathbin{+\!\!+} concat\ (yss) \\
-&= concat\ ([\ ]) \mathbin{+\!\!+} concat\ (yss)
+&= [\ ] ++ concat\ (yss) \\
+&= concat\ ([\ ]) ++ concat\ (yss)
 \end{aligned}
 $$
 
@@ -49,7 +49,7 @@ $$
 ある $xss$ について、
 
 $$
-concat\ (xss \mathbin{+\!\!+} yss) = concat\ (xss) \mathbin{+\!\!+} concat\ (yss)
+concat\ (xss ++ yss) = concat\ (xss) ++ concat\ (yss)
 $$
 
 が成り立つと仮定する。
@@ -60,22 +60,22 @@ $xss' = xs : xss$ とすると、
 
 $$
 \begin{aligned}
-&concat\ ((xs : xss) \mathbin{+\!\!+} yss) \\
-&= concat\ (xs : (xss \mathbin{+\!\!+} yss)) \\
-&= xs \mathbin{+\!\!+} concat\ (xss \mathbin{+\!\!+} yss) \\
-&= xs \mathbin{+\!\!+} (concat\ (xss) \mathbin{+\!\!+} concat\ (yss))
+&concat\ ((xs : xss) ++ yss) \\
+&= concat\ (xs : (xss ++ yss)) \\
+&= xs ++ concat\ (xss ++ yss) \\
+&= xs ++ (concat\ (xss) ++ concat\ (yss))
 \end{aligned}
 $$
 
 ここで、最後の等式には帰納法の仮定を用いた。
 
-一方、 $\mathbin{+\!\!+}$ の結合性より、
+一方、 $++$ の結合性より、
 
 $$
 \begin{aligned}
-&concat\ ((xs : xss)) \mathbin{+\!\!+} concat\ (yss) \\
-&= (xs \mathbin{+\!\!+} concat\ (xss)) \mathbin{+\!\!+} concat\ (yss) \\
-&= xs \mathbin{+\!\!+} (concat\ (xss) \mathbin{+\!\!+} concat\ (yss))
+&concat\ ((xs : xss)) ++ concat\ (yss) \\
+&= (xs ++ concat\ (xss)) ++ concat\ (yss) \\
+&= xs ++ (concat\ (xss) ++ concat\ (yss))
 \end{aligned}
 $$
 
@@ -86,7 +86,7 @@ $$
 以上より、数学的帰納法によって、
 
 $$
-concat\ (xss \mathbin{+\!\!+} yss) = concat\ (xss) \mathbin{+\!\!+} concat\ (yss)
+concat\ (xss ++ yss) = concat\ (xss) ++ concat\ (yss)
 $$
 
 が成り立つ。 $\square$
