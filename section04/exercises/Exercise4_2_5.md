@@ -3,7 +3,7 @@
 すべての $xs, ys$ について、
 
 $$
-length\ (xs \mathbin{+\!\!+} ys) = length\ (xs) + length\ (ys)
+length\ (xs ++ ys) = length\ (xs) + length\ (ys)
 $$
 
 が成り立つ。
@@ -28,7 +28,7 @@ $xs = [\ ]$ のとき、
 
 $$
 \begin{aligned}
-length\ ([\ ] \mathbin{+\!\!+} ys)
+length\ ([\ ] ++ ys)
 &= length\ (ys) \\
 &= 0 + length\ (ys) \\
 &= length\ ([\ ]) + length\ (ys)
@@ -42,7 +42,7 @@ $$
 ある $xs$ について、
 
 $$
-length\ (xs \mathbin{+\!\!+} ys) = length\ (xs) + length\ (ys)
+length\ (xs ++ ys) = length\ (xs) + length\ (ys)
 $$
 
 が成り立つと仮定する。
@@ -53,9 +53,9 @@ $xs' = x : xs$ とすると、
 
 $$
 \begin{aligned}
-&length\ ((x : xs) \mathbin{+\!\!+} ys) \\
-&= length\ (x : (xs \mathbin{+\!\!+} ys)) \\
-&= 1 + length\ (xs \mathbin{+\!\!+} ys) \\
+&length\ ((x : xs) ++ ys) \\
+&= length\ (x : (xs ++ ys)) \\
+&= 1 + length\ (xs ++ ys) \\
 &= 1 + length\ (xs) + length\ (ys)
 \quad \text{（帰納法の仮定）} \\
 &= length\ (x : xs) + length\ (ys)
@@ -69,7 +69,7 @@ $$
 以上より、数学的帰納法によって、
 
 $$
-length\ (xs \mathbin{+\!\!+} ys) = length\ (xs) + length\ (ys)
+length\ (xs ++ ys) = length\ (xs) + length\ (ys)
 $$
 
 が成り立つ。 $\square$
