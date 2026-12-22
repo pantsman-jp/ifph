@@ -3,7 +3,7 @@
 すべての $xss, yss$ について、
 
 $$
-concat\ (xss ++ yss) = concat\ (xss) ++ concat\ (yss)
+concat\ (xss \text{ ++ } yss) = concat\ (xss) \text{ ++ } concat\ (yss)
 $$
 
 が成り立つ。
@@ -12,15 +12,15 @@ $$
 
 ```haskell
 concat [] = []
-concat (xs : xss) = xs ++ concat xss
+concat (xs : xss) = xs \text{ ++ } concat xss
 ```
 
 とする。
 
-また、 $++$ の結合法則は認める。すなわち、すべての $xs, ys, zs$ について、
+また、 $\text{ ++ }$ の結合法則は認める。すなわち、すべての $xs, ys, zs$ について、
 
 $$
-(xs ++ ys) ++ zs = xs ++ (ys ++ zs)
+(xs \text{ ++ } ys) \text{ ++ } zs = xs \text{ ++ } (ys \text{ ++ } zs)
 $$
 
 が成り立つとする。
@@ -35,10 +35,10 @@ $xss = [\ ]$ のとき、
 
 $$
 \begin{aligned}
-concat\ ([\ ] ++ yss)
+concat\ ([\ ] \text{ ++ } yss)
 &= concat\ (yss) \\
-&= [\ ] ++ concat\ (yss) \\
-&= concat\ ([\ ]) ++ concat\ (yss)
+&= [\ ] \text{ ++ } concat\ (yss) \\
+&= concat\ ([\ ]) \text{ ++ } concat\ (yss)
 \end{aligned}
 $$
 
@@ -49,7 +49,7 @@ $$
 ある $xss$ について、
 
 $$
-concat\ (xss ++ yss) = concat\ (xss) ++ concat\ (yss)
+concat\ (xss \text{ ++ } yss) = concat\ (xss) \text{ ++ } concat\ (yss)
 $$
 
 が成り立つと仮定する。
@@ -60,22 +60,22 @@ $xss' = xs : xss$ とすると、
 
 $$
 \begin{aligned}
-&concat\ ((xs : xss) ++ yss) \\
-&= concat\ (xs : (xss ++ yss)) \\
-&= xs ++ concat\ (xss ++ yss) \\
-&= xs ++ (concat\ (xss) ++ concat\ (yss))
+&concat\ ((xs : xss) \text{ ++ } yss) \\
+&= concat\ (xs : (xss \text{ ++ } yss)) \\
+&= xs \text{ ++ } concat\ (xss \text{ ++ } yss) \\
+&= xs \text{ ++ } (concat\ (xss) \text{ ++ } concat\ (yss))
 \end{aligned}
 $$
 
 ここで、最後の等式には帰納法の仮定を用いた。
 
-一方、 $++$ の結合性より、
+一方、 $\text{ ++ }$ の結合性より、
 
 $$
 \begin{aligned}
-&concat\ ((xs : xss)) ++ concat\ (yss) \\
-&= (xs ++ concat\ (xss)) ++ concat\ (yss) \\
-&= xs ++ (concat\ (xss) ++ concat\ (yss))
+&concat\ ((xs : xss)) \text{ ++ } concat\ (yss) \\
+&= (xs \text{ ++ } concat\ (xss)) \text{ ++ } concat\ (yss) \\
+&= xs \text{ ++ } (concat\ (xss) \text{ ++ } concat\ (yss))
 \end{aligned}
 $$
 
@@ -86,7 +86,7 @@ $$
 以上より、数学的帰納法によって、
 
 $$
-concat\ (xss ++ yss) = concat\ (xss) ++ concat\ (yss)
+concat\ (xss \text{ ++ } yss) = concat\ (xss) \text{ ++ } concat\ (yss)
 $$
 
 が成り立つ。 $\square$
