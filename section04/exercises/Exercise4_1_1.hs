@@ -1,0 +1,1 @@
+ans = (and [], length ([] ++ "char"))
