@@ -3,7 +3,7 @@
 すべてのリスト $xs$ に対して、
 
 $$
-xs ++ [\ ] = xs
+xs \mathbin{+\!\!+} [\ ] = xs
 $$
 
 が成り立つ。
@@ -17,7 +17,7 @@ $take \ n \ xs$ を、リスト $x$ の先頭から最大 $n$ 個の要素を取
 $$
 P(n): \quad
 \forall xs,\quad
-take\ n\ (xs ++ [\ ])
+take\ n\ (xs \mathbin{+\!\!+} [\ ])
 =
 take\ n\ xs
 $$
@@ -28,7 +28,7 @@ $n=0$ のとき、
 
 $$
 \begin{aligned}
-take\ 0\ (xs ++ [\ ])
+take\ 0\ (xs \mathbin{+\!\!+} [\ ])
 &= [\ ]
 \\
 &= take\ 0\ xs
@@ -44,7 +44,7 @@ $$
 すなわち、任意の $xs$ に対して、
 
 $$
-take\ n\ (xs ++ [\ ])
+take\ n\ (xs \mathbin{+\!\!+} [\ ])
 =
 take\ n\ xs
 $$
@@ -57,10 +57,10 @@ $$
 
 **(1) $xs = \bot$ の場合**
 
-$++$ は第1引数を評価する必要があるため、
+$\mathbin{+\!\!+}$ は第1引数を評価する必要があるため、
 
 $$
-\bot ++ [\ ] = \bot
+\bot \mathbin{+\!\!+} [\ ] = \bot
 $$
 
 となる。したがって、両辺は等しい。
@@ -69,7 +69,7 @@ $$
 
 $$
 \begin{aligned}
-take\ (n+1)\ ([\ ] ++ [\ ])
+take\ (n+1)\ ([\ ] \mathbin{+\!\!+} [\ ])
 &= take\ (n+1)\ [\ ]
 \\
 &= [\ ]
@@ -82,11 +82,11 @@ $$
 
 $$
 \begin{aligned}
-&take\ (n+1)\ ((x : ys) ++ [\ ])
+&take\ (n+1)\ ((x : ys) \mathbin{+\!\!+} [\ ])
 \\
-&= take\ (n+1)\ (x : (ys ++ [\ ]))
+&= take\ (n+1)\ (x : (ys \mathbin{+\!\!+} [\ ]))
 \\
-&= x : take\ n\ (ys ++ [\ ])
+&= x : take\ n\ (ys \mathbin{+\!\!+} [\ ])
 \\
 &= x : take\ n\ ys
 \qquad \text{（帰納法の仮定）}
